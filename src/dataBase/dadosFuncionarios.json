@@ -1,0 +1,20 @@
+[
+    {
+        "nome": "PATRICK THIAGO MARTINS BELTRÃO",
+        "cpf": "04387542128",
+        "email": "patrick.beltrao@outlook.com",
+        "salarioAtual": 7200
+    },
+    {
+        "nome": "THAIS SENA MOREIRA",
+        "cpf": "01143003136",
+        "email": "thaissenamoreira@gmail.com",
+        "salarioAtual": 3600
+    },
+    {
+        "nome": "PAULO QUEIROZ",
+        "cpf": "0900033333",
+        "email": "paulo.queiroz@gmail.com",
+        "salarioAtual": 4400
+    }
+]
